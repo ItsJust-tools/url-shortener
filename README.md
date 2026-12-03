@@ -1,46 +1,26 @@
-# BPM Tap Tempo
+# URL Shortener
 
-Tap in rhythm with a song and get an instant BPM estimate. A practical tempo-tapping utility for musicians, DJs and producers.
+Shorten long URLs with custom slugs, QR codes, click tracking, and shareable state.
 
-**Live:** [bpm-tap-tempo.itsjust.tools](https://bpm-tap-tempo.itsjust.tools)
+**Live:** [url-shortener.itsjust.tools](https://url-shortener.itsjust.tools)
 
 ## Features
 
-- Tap with the big pad, the toolbar button, `Space` or `T` — average BPM updates live
-- Sliding window of recent taps (2–30s, default 10s); the sequence resets after 2 seconds of inactivity
-- Live beat interval in milliseconds alongside BPM
-- BPM confidence range (min/max interval among recent taps)
-- Preset BPM reference grid (60/90/120/150/180) highlighting the nearest preset
-- Audio click feedback via the Web Audio API (toggle with the sidebar switch or `K`)
-- Copy the computed BPM to the clipboard (`C`) with toast feedback
-- Shareable state via URL, `.itsjust.json` import/export and image/PDF export
-- 100% client-side — no data ever leaves your browser
+- **Custom short slugs** — create human-readable, URL-safe slugs (lowercase alphanumeric, hyphens, underscores)
+- **Auto-generated random slugs** — leave the slug field empty to generate a 6-character random slug
+- **QR code generation** — each short link can be exported as a QR code for easy scanning and sharing
+- **Click tracking** — each short link tracks how many times it's been followed, plus last-click timestamp
+- **Shareable state via URL** — encode your current tool state in the URL to share your work
+- **Copy to clipboard with toast feedback** — copy short links and get visual confirmation
+- **Recent links history panel** — view all your shortened links, newest first, with click statistics
+- **Responsive mobile-first design** — works on desktop and mobile
 
 ## Keyboard shortcuts
 
-| Key           | Action             |
-| ------------- | ------------------ |
-| `Space` / `T` | Tap                |
-| `R`           | Reset tap sequence |
-| `C`           | Copy BPM           |
-| `K`           | Toggle audio click |
+- `Ctrl/Cmd + /` — toggle keyboard shortcuts dialog
 
-## Development
+## Built with
 
-```bash
-npm install
-npm run build -w @itsjust/core   # build shared core first
-npm run dev
-npm test
-```
-
-## Deployment
-
-```bash
-docker build -t itsjust-bpm-tap-tempo .
-docker run -p 3000:3000 itsjust-bpm-tap-tempo
-```
-
-## License
-
-MIT
+- Next.js, React, Tailwind CSS
+- @itsjust/core framework
+- 100% client-side — no data ever leaves your browser
