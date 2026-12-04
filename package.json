@@ -59,7 +59,7 @@
     "@types/node": "^25",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.0.2",
+    "@vitejs/plugin-react": "^6.3.0",
     "@vitest/coverage-v8": "^5.1.2",
     "depcheck": "^1.4.7",
     "eslint": "9.39.2",
@@ -69,7 +69,7 @@
     "lint-staged": "^17.0.7",
     "prettier": "^3.9.1",
     "tailwindcss": "^4",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^6",
     "vitest": "^5.1.2"
   },
